@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="330" viewBox="0 0 520 330" role="img" aria-labelledby="title">
+  <title id="title">Nemesis player status</title>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1424"/><stop offset="1" stop-color="#111A31"/></linearGradient>
+    <filter id="g"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect x="1" y="1" width="518" height="328" rx="14" fill="url(#panel)" stroke="#4CAFEA" stroke-opacity=".7"/>
+  <path d="M18 52H502" stroke="#4CAFEA" stroke-opacity=".4"/>
+  <g font-family="monospace">
+    <text x="24" y="32" fill="#8DD8FF" font-size="14" letter-spacing="2">PLAYER STATUS // 001</text>
+    <text x="24" y="82" fill="#EAF6FF" font-size="25" font-weight="bold">NEMESIS</text>
+    <text x="24" y="105" fill="#8DA9C6" font-size="12">CLASS: BACKEND DEVELOPER</text>
+    <text x="24" y="146" fill="#80CFFF" font-size="12">SYSTEM ATTRIBUTES</text>
+    <text x="24" y="178" fill="#C6D9EC" font-size="13">ARCHITECTURE</text>
+    <rect x="185" y="166" width="270" height="12" rx="6" fill="#1B2C43"/>
+    <rect x="185" y="166" width="182" height="12" rx="6" fill="#4CAFEA" filter="url(#g)"/>
+    <text x="24" y="214" fill="#C6D9EC" font-size="13">PROBLEM SOLVING</text>
+    <rect x="185" y="202" width="270" height="12" rx="6" fill="#1B2C43"/>
+    <rect x="185" y="202" width="166" height="12" rx="6" fill="#7C8DFF"/>
+    <text x="24" y="250" fill="#C6D9EC" font-size="13">CONSISTENCY</text>
+    <rect x="185" y="238" width="270" height="12" rx="6" fill="#1B2C43"/>
+    <rect x="185" y="238" width="198" height="12" rx="6" fill="#58D9C2"/>
+    <text x="24" y="296" fill="#7F9AB8" font-size="11">ATTRIBUTES ARE A VISUAL MOTIF — NOT MEASURED SCORES</text>
+  </g>
+  <path d="M486 18h16v16" fill="none" stroke="#8DD8FF" stroke-width="2"/>
+</svg>

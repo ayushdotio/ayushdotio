@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">NEMESIS SYSTEM — Player registration</title>
+  <desc id="desc">A dark futuristic system interface with cyan holographic borders and player registration text.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070B14"/><stop offset=".55" stop-color="#0B1426"/><stop offset="1" stop-color="#11132B"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#347BBA" stop-opacity=".15"/><stop offset=".5" stop-color="#78D5FF"/><stop offset="1" stop-color="#8B8AFF" stop-opacity=".2"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#6ABEFF" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="340" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="18" fill="url(#grid)"/>
+  <path d="M26 60V26H110M1090 26h84v34M26 280v34h84m980 0h84v-34" fill="none" stroke="#65C8FF" stroke-width="2" opacity=".8"/>
+  <path d="M26 88H1174M26 252H1174" stroke="url(#line)" stroke-width="1"/>
+  <g fill="#8FCFFF" font-family="monospace" letter-spacing="3">
+    <text x="62" y="67" font-size="14">NEMESIS // SYSTEM INTERFACE</text>
+    <text x="1138" y="67" text-anchor="end" font-size="12">BUILD 2026.12</text>
+    <text x="64" y="292" font-size="12" opacity=".75">PLAYER REGISTRATION COMPLETE</text>
+    <text x="1138" y="292" text-anchor="end" font-size="12" opacity=".75">STATUS: ONLINE</text>
+  </g>
+  <g filter="url(#glow)">
+    <text x="62" y="177" fill="#F0F8FF" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="800" letter-spacing="8">NEMESIS</text>
+    <text x="66" y="218" fill="#78CFFF" font-family="monospace" font-size="21" letter-spacing="5">THE SYSTEM-BUILDER</text>
+  </g>
+  <g transform="translate(1000 112)" fill="none" stroke="#6CCBFF">
+    <path d="M0 34L58 0l58 34v68l-58 34L0 102z" stroke-width="1.5" opacity=".7"/>
+    <path d="M20 45L58 23l38 22v46l-38 22-38-22z" stroke-width="1.2" opacity=".55"/>
+    <path d="M58 23v90M20 45l76 46M96 45L20 91" opacity=".35"/>
+    <circle cx="58" cy="68" r="9" fill="#78D5FF" fill-opacity=".22" filter="url(#glow)"/>
+  </g>
+  <g fill="#79CFFF">
+    <circle cx="940" cy="110" r="2"/><circle cx="968" cy="226" r="2"/><circle cx="180" cy="238" r="2"/>
+  </g>
+</svg>
